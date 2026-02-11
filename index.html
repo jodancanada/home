@@ -110,6 +110,9 @@
         .con-mi{width:32px;height:32px;background:rgba(200,132,46,.15);border-radius:6px;display:flex;align-items:center;justify-content:center}
         .con-mi svg{width:16px;height:16px;stroke:var(--amber);fill:none;stroke-width:2}
         .con-mock span{color:rgba(255,255,255,.6);font-size:.85rem;font-weight:300}
+        .con-cta{display:inline-flex;align-items:center;gap:.6rem;background:var(--amber);color:var(--white);padding:.85rem 2rem;border-radius:6px;text-decoration:none;font-weight:500;font-size:.95rem;transition:all .3s;margin-top:1.5rem}
+        .con-cta:hover{background:var(--amber-dark)}
+        .con-cta svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
         .area{background:var(--coal);position:relative;overflow:hidden}
         .area::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.02) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.02) 1px,transparent 1px);background-size:80px 80px}
@@ -273,13 +276,16 @@
         <div class="con-grid">
             <div class="con-text reveal">
                 <p>Consyra is our in-house technology platform currently in development, designed to support intelligent project, warranty, and property management.</p>
-                <p>Built specifically for CMHC-backed and multi-family properties, Consyra reflects our commitment to combining field expertise with smart technology to improve transparency, accountability, and long-term asset performance.</p>
+                <p>Built specifically for CMHC-backed and multi-family properties, Consyra streamlines the full post-construction lifecycle — from warranty tracking and deficiency management to tenant issue resolution and data-driven property oversight.</p>
+                <p>Consyra reflects our commitment to combining field expertise with smart technology to improve transparency, accountability, and long-term asset performance for builders, owners, and property managers.</p>
                 <div class="con-feats">
                     <div class="con-feat"><div class="con-dot"></div>Warranty tracking and deficiency management</div>
                     <div class="con-feat"><div class="con-dot"></div>Tenant issue reporting and resolution workflows</div>
                     <div class="con-feat"><div class="con-dot"></div>Documentation, inspections, and communication</div>
                     <div class="con-feat"><div class="con-dot"></div>Data-driven oversight for owners, builders, and property managers</div>
+                    <div class="con-feat"><div class="con-dot"></div>Role-based access for all stakeholders</div>
                 </div>
+                <a href="https://www.consyra.app" target="_blank" class="con-cta">Visit Consyra.app <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
             </div>
             <div class="con-vis reveal">
                 <div class="con-badge">In Development</div>
@@ -290,6 +296,7 @@
                     <div class="con-mock"><div class="con-mi"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><span>Tenant Issue Workflows</span></div>
                     <div class="con-mock"><div class="con-mi"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div><span>Inspection Documentation</span></div>
                     <div class="con-mock"><div class="con-mi"><svg viewBox="0 0 24 24"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg></div><span>Data-Driven Insights</span></div>
+                    <div class="con-mock"><div class="con-mi"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div><span>Multi-Stakeholder Access</span></div>
                 </div>
             </div>
         </div>
@@ -348,7 +355,7 @@
     <div class="finner">
         <div class="flogo">JoDan<span>Group</span></div>
         <p>&copy; 2026 JoDan Group. All rights reserved.</p>
-        <p class="fc">Consyra™ is a proprietary platform developed by JoDan Group.</p>
+        <p class="fc"><a href="https://www.consyra.app" target="_blank" style="color:rgba(255,255,255,.4);text-decoration:none;transition:color .3s" onmouseover="this.style.color='#c8842e'" onmouseout="this.style.color='rgba(255,255,255,.4)'">Consyra™</a> is a proprietary platform developed by JoDan Group.</p>
     </div>
 </footer>
 
@@ -360,3 +367,4 @@ document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
 </script>
 </body>
 </html>
+
